@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online CME Webinar | Arya Pharmalab Pvt. Ltd.</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f7fbfc 0%, #eef6f7 100%);
+      color: #0e2439;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top Navigation */
+    header {
+      background: #ffffff;
+      padding: 18px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brands {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+      color: #0e2439;
+      flex-wrap: wrap;
+    }
+
+    .brands span.divider {
+      color: #cbd5e1;
+      font-weight: 300;
+    }
+
+    .logo img {
+      height: 44px;
+      width: auto;
+      display: block;
+    }
+
+    /* Hero Section */
+    .hero {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 40px 5% 20px;
+      gap: 40px;
+      max-width: 1320px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .hero-text {
+      flex: 1;
+      max-width: 480px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e6f2f5;
+      color: #0e2439;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero-text h1 {
+      font-size: 52px;
+      line-height: 1.1;
+      font-weight: 800;
+      color: #0e2439;
+    }
+
+    .packshots {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .packshots img {
+      max-width: 210px;
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 12px 28px rgba(14, 36, 57, 0.12);
+      background: #fff;
+    }
+
+    /* Registration Bar */
+    .registration-wrapper {
+      padding: 20px 5% 48px;
+      max-width: 1320px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .registration-card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 24px 28px;
+      box-shadow: 0 12px 35px rgba(14, 36, 57, 0.08);
+    }
+
+    .reg-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr auto;
+      gap: 18px;
+      align-items: end;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #111827;
+    }
+
+    .field input {
+      padding: 12px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .field input:focus {
+      border-color: #009879;
+    }
+
+    .btn-submit {
+      background: #009879;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 13px 28px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+      white-space: nowrap;
+      height: 46px;
+    }
+
+    .btn-submit:hover {
+      background: #007f65;
+    }
+
+    .btn-submit:disabled {
+      background: #6ee7b7;
+      cursor: not-allowed;
+    }
+
+    .status-msg {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #007f65;
+      min-height: 18px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text h1 {
+        font-size: 38px;
+      }
+      .reg-form {
+        grid-template-columns: 1fr;
+      }
+      .btn-submit {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brands">
+      <span>METOFORM</span><span class="divider">|</span>
+      <span>EMPAGLIP</span><span class="divider">|</span>
+      <span>SITAGLIP</span><span class="divider">|</span>
+      <span>AARLOD</span>
+    </div>
+    <div class="logo">
+      <img src="Arya Logo JPG.jpeg" alt="Arya Pharmalab Pvt. Ltd." />
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-text">
+      <div class="badge">Online CME Webinar</div>
+      <h1>Online CME<br />Webinar</h1>
+    </div>
+
+    <div class="packshots">
+      <img src="image_53712c.png" alt="AARLOD 10" />
+      <img src="image_537166.png" alt="SITADIL 50" />
+      <img src="image_537187.png" alt="AARLOD ATH" />
+    </div>
+  </main>
+
+  <section class="registration-wrapper">
+    <div class="registration-card">
+      <form id="cmeForm" class="reg-form">
+        <div class="field">
+          <label for="drName">Dr Name</label>
+          <input type="text" id="drName" name="drName" placeholder="Enter your name" required />
+        </div>
+
+        <div class="field">
+          <label for="mobile">Mobile Number</label>
+          <input type="tel" id="mobile" name="mobile" placeholder="Enter mobile number" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email ID</label>
+          <input type="email" id="email" name="email" placeholder="Enter email ID" required />
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn-submit">Join the Meeting</button>
+      </form>
+      <div id="statusMsg" class="status-msg"></div>
+    </div>
+  </section>
+
+  <script>
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxy3IRb0QCR4GunQwt4E2GDBmXMT3hX000qJQ4lgm5kMuDYo6pD-hW4cbdHmuHyoVEfGA/exec";
+    const MEET_LINK = "https://meet.google.com/wcj-zvjc-xsf";
+
+    const form = document.getElementById("cmeForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const statusMsg = document.getElementById("statusMsg");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Joining...";
+      statusMsg.textContent = "Saving your details and redirecting to Google Meet...";
+
+      const payload = {
+        drName: document.getElementById("drName").value.trim(),
+        mobile: document.getElementById("mobile").value.trim(),
+        email: document.getElementById("email").value.trim()
+      };
+
+      try {
+        await fetch(SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+      } catch (err) {
+        console.error("Submission error:", err);
+      } finally {
+        window.location.href = MEET_LINK;
+      }
+    });
+  </script>
+
+</body>
+</html>
